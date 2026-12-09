@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product One | Juicy Bite</title>
+        <link rel="stylesheet" href="../css/styles.css">
+        <link rel="icon" href="../images/siteIcon.jpg">
+        <meta name="description" content="Juicy Bite drinks and snacks made with fresh ingredients.">
+        <meta name="keywords" content="Juicy Bite, drinks, snacks, food, fresh ingredients, Kansas City">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="../images/logoJB.jpg" alt="Juicy Bite Logo">
+        </div>
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../aboutus.html">About</a></li>
+            <li><a href="../products/product.html">Shop</a></li>
+            <li><a class="button">Cart</a></li>
+        </ul>
+    </nav>
+
+    <div class="nav-color-bar"></div>
+
+    <main>
+        <section class="product-details">
+            <img src="../images/product-1.jpg" alt="Boba Tea">
+            <div class="product-info">
+                <h1>Boba Tea</h1>
+                <p class="price">$5.00</p>
+                <!--
+                <p>A simple, well-made product designed for everyday use. Built from good materials so it lasts for years.</p>
+                -->
+                
+                <select id="flavor" name="flavor">
+                    <option value="" disabled selected>Select a flavor</option>
+                    <option value="citrus">Citrus</option>
+                    <option value="strawberry">Strawberry</option>
+                    <option value="mango">Mango</option>
+                    <option value="watermelon">Watermelon</option>
+                    <option value="pineapple">Pineapple</option>
+                </select>
+
+                <select id="addon" name="addon">
+                    <option value="" disabled selected>Select an addon</option>
+                    <option value="none">None</option>
+                    <option value="tapioca">Tapioca Pearls</option>
+                    <option value="brown-sugar">Brown Sugar Popping Boba</option>
+                    <option value="strawberry">Strawberry Popping Boba</option>
+                    <option value="mango">Mango Popping Boba</option>
+                    <option value="lychee">Lychee Popping Boba</option>
+                    <option value="jelly">Rainbow Jelly</option>
+                </select>
+
+                <div class="product-sizes">
+                    <p>Choose a Size</p>
+
+                    <div class="size-options">
+                        <button type="button" class="size-button active">S</button>
+                        <button type="button" class="size-button">M</button>
+                        <button type="button" class="size-button">L</button>
+                    </div>
+                </div>
+
+                <label for="qty">Quantity</label>
+                <input type="number" id="qty" name="qty" value="1" min="1">
+                <button type="button">Add to Cart</button>
+            </div>
+        </section>
+
+        <section class="tabs">
+            <div class="tab-buttons">
+                <button type="button" class="tab-button tab-active" data-tab="description">Description</button>
+                <button type="button" class="tab-button" data-tab="details">Details</button>
+                <button type="button" class="tab-button" data-tab="shipping">Shipping</button>
+            </div>
+
+            <div class="tab-panel" id="description">
+                <p>Product One is made for everyday use. It is simple, sturdy, and looks good anywhere in your home.</p>
+            </div>
+
+            <div class="tab-panel" id="details">
+                <ul>
+                    <li>Material: Solid wood</li>
+                    <li>Size: 10 x 10 x 4 in</li>
+                    <li>Made in Kansas City</li>
+                </ul>
+            </div>
+
+            <div class="tab-panel" id="shipping">
+                <p>Orders ship within 2 business days. Return any unused item within 30 days.</p>
+            </div>
+        </section>
+
+        <!--
+        <section>
+            <h2>Customer Reviews</h2>
+            <div class="reviews">
+                <div class="review">
+                    <img src="../images/avatar.png" alt="Photo of Sarah M.">
+                    <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                    <p>"Exactly what I was looking for. Great quality and it arrived fast."</p>
+                    <h3>Sarah M.</h3>
+                </div>
+                <div class="review">
+                    <img src="../images/avatar.png" alt="Photo of James T.">
+                    <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p>
+                    <p>"Simple and well made. I already ordered a second one."</p>
+                    <h3>James T.</h3>
+                </div>
+                <div class="review">
+                    <img src="../images/avatar.png" alt="Photo of Priya K.">
+                    <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                    <p>"Looks even better in person. I would recommend it to a friend."</p>
+                    <h3>Priya K.</h3>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>FAQs</h2>
+            <div class="faqs">
+                <div class="faq">
+                    <button type="button" class="faq-question">How long does shipping take?</button>
+                    <div class="faq-answer">
+                        <p>Most orders ship within 2 business days and arrive in 3 to 5 days.</p>
+                    </div>
+                </div>
+
+                <div class="faq">
+                    <button type="button" class="faq-question">Can I return my order?</button>
+                    <div class="faq-answer">
+                        <p>Yes. You can return any unused item within 30 days for a full refund.</p>
+                    </div>
+                </div>
+
+                <div class="faq">
+                    <button type="button" class="faq-question">How do I care for it?</button>
+                    <div class="faq-answer">
+                        <p>Wipe it clean with a soft, damp cloth. Skip harsh cleaners.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+-->
+    </main>
+
+    <footer>
+        <section class="footer-top">
+            <div>
+                <h3>About Us</h3>
+                <p>A sentence or two about who you are and what you make.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../aboutus.html">About</a></li>
+                    <li><a href="../products/product.html">Shop</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>123 Avenue Street, Kansas City, MO</p>
+                <p>(816) 555-0123</p>
+                <p>hello@juicybite.com</p>
+            </div>
+            <div>
+                <h3>Follow Us</h3>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">TikTok</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Get in Touch</h3>
+                <form>
+                    <input type="email" placeholder="Your email">
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+        </section>
+        <section class="footer-bottom">
+            <p>&copy; 2026 Juicy Bite. All rights reserved.</p>
+        </section>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="../js/script.js" defer></script>
+</body>
+</html>

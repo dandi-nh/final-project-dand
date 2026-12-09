@@ -1,0 +1,411 @@
+/*
+Black: #231f20
+Orange: #f7942c
+Yellow: #fdc531
+Blue: #00aedf
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+
+/* Base */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+    line-height: 1.6;
+    color: #222222;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+h2 {
+    text-align: center;
+}
+
+/* Nav Bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 32px;
+    background-color: #ffffff;
+    color: #231f20;
+    /*border-radius: 50px;*/
+    /*margin-bottom: 16px;*/
+}
+
+.logo img {
+    height: 100px;
+}
+
+.nav-links {
+    font-weight: 600;
+    display: flex;
+    font-size: 20px;
+    align-items: center;
+    gap: 32px;
+    margin: 0;
+}
+
+.nav-color-bar {
+    width: 100%;
+    height: 4px;
+    background-color: #f7942c;
+    margin: 0;
+    margin-bottom: 30px;
+}
+
+/* Main */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px 16px;
+}
+
+main section {
+    margin-bottom: 64px;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #222222;
+    color: #ffffff;
+}
+
+.button:hover {
+    background-color: #444444;
+}
+
+/* Forms */
+input,
+textarea,
+button {
+    font: inherit;
+    padding: 8px;
+}
+
+button {
+    background-color: #222222;
+    color: #ffffff;
+    border: 0;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background-color: #f4f4f4;
+}
+
+.footer-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px 16px;
+}
+
+.footer-top div {
+    flex: 1 1 160px;
+}
+
+.footer-top form {
+    display: flex;
+}
+
+.footer-top input {
+    flex: 1;
+    min-width: 0;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 16px;
+    border-top: 1px solid #dddddd;
+}
+
+/* Hero */
+
+.hero {
+    display: flex;
+    /*flex-wrap: wrap;*/
+    align-items: flex-start;
+    /*gap: 32px;*/
+    max-width: fit-content;
+    max-height: fit-content;
+    margin: 0 auto;
+    padding: 25% 16px;
+}
+
+.hero-background {
+    background-image: url('../images/heroImage.jpg');
+    /*max-width: 100%;*/
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    font-weight: 800;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.hero img {
+    flex: 1 1 340px;
+    min-width: 0;
+}
+
+.hero h1 {
+    font-size: 52px;
+    font-weight: 900;
+    line-height: 1.1;
+    margin: 0 0 16px;
+    color: #ffffff;
+}
+
+.hero p {
+    font-size: 20px;
+    margin: 0 0 24px;
+}
+
+.heroButton {
+    display: inline-block;
+    font-size: 20px;
+    padding: 8px 16px;
+    background-color: #222222;
+    color: #ffffff;
+}
+
+/* Product cards */
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+.product {
+    flex: 1 1 220px;
+    text-align: center;
+}
+
+/* About */
+.about,
+.about-intro {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 32px;
+}
+
+.about img,
+.about-intro img {
+    flex: 1 1 300px;
+    min-width: 0;
+}
+
+.about div,
+.about-intro div {
+    flex: 1 1 300px;
+}
+
+.about h2 {
+    text-align: left;
+}
+
+/* Values */
+.values {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+.value {
+    flex: 1 1 220px;
+    padding: 24px;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+/* Contact form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Product details */
+.product-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+.product-details img {
+    flex: 1 1 300px;
+    min-width: 0;
+}
+
+.product-info {
+    flex: 1 1 300px;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.product-info input {
+    width: 80px;
+    margin-right: 8px;
+}
+
+.product-info select {
+    display: block;
+    width: 100%;
+    font-family: inherit;
+    font-size: 16px;
+    padding: 12px 16px;
+    margin: 8px 0 20px;
+    color: #231f20;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+.product-sizes {
+    margin: 20px 0;
+}
+
+.product-sizes p {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.size-options {
+    display: flex;
+    gap: 12px;
+}
+
+.size-button {
+    width: 45px;
+    height: 45px;
+    border: 1px solid #231f20;
+    border-radius: 50%;
+    background-color: #ffffff;
+    color: #231f20;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.size-button:hover {
+    background-color: #f7942c;
+    border-color: #f7942c;
+    color: #ffffff;
+}
+
+.size-button.active {
+    background-color: #231f20;
+    color: #ffffff;
+    border-color: #231f20;
+}
+
+
+/* Tabs */
+.tab-buttons {
+    display: flex;
+    border-bottom: 2px solid #222222;
+}
+
+.tab-button {
+    background-color: #eeeeee;
+    color: #222222;
+    margin-right: 4px;
+    padding: 12px 20px;
+}
+
+.tab-active {
+    background-color: #222222;
+    color: #ffffff;
+}
+
+.tab-panel {
+    padding: 24px;
+    border: 1px solid #dddddd;
+    border-top: 0;
+}
+
+/* Reviews */
+.reviews {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+.review {
+    flex: 1 1 220px;
+    padding: 24px;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+.review img {
+    width: 70px;
+    border-radius: 50%;
+}
+
+.stars {
+    color: #e0a800;
+    margin: 0;
+}
+
+/* FAQ */
+.faq {
+    border-bottom: 1px solid #dddddd;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 16px;
+    text-align: left;
+    background-color: transparent;
+    color: #222222;
+    font-weight: bold;
+}
+
+.faq-open {
+    background-color: #f4f4f4;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 16px;
+}
